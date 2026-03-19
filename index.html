@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Little Nutty Professors — Gold Star Award-winning Early Childhood Development Centre in Meyerton, Gauteng. Nurturing curious young minds aged 3 months to 6 years since 2014.">
+  <meta name="theme-color" content="#3A7D5A">
+  <title>Little Nutty Professors | ECD Centre Meyerton</title>
+
+  <link rel="icon" href="assets/logos/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER
+  ============================================================ -->
+  <header class="header" id="header">
+    <div class="container">
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#home" class="nav__logo" aria-label="Little Nutty Professors — home">
+          <img src="assets/logos/logo.svg" alt="Little Nutty Professors" width="168" height="48">
+        </a>
+
+        <ul class="nav__list" id="navList" role="list">
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#services" class="nav__link">Programmes</a></li>
+          <li><a href="#reviews" class="nav__link">Testimonials</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+          <li>
+            <a href="tel:+27823351164" class="nav__cta">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              +27 82 335 1164
+            </a>
+          </li>
+        </ul>
+
+        <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navList">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO
+    ============================================================ -->
+    <section class="hero" id="home">
+      <div class="hero__glow hero__glow--1" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--2" aria-hidden="true"></div>
+
+      <div class="container hero__container">
+
+        <!-- Left: copy -->
+        <div class="hero__content">
+          <div class="hero__badge">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+            </svg>
+            Gold Star Award — SA Childcare Association
+          </div>
+
+          <h1 class="hero__title">
+            Where Every Child's<br>
+            <em>Potential Blooms</em>
+          </h1>
+
+          <p class="hero__text">
+            A Gold Star Award-winning Early Childhood Development Centre nurturing curious young minds aged 3 months to 6 years in Meyerton, Gauteng — proudly serving families since 2014.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--cta">Enrol Your Child Today</a>
+            <a href="#services" class="btn btn--ghost">View Our Programmes</a>
+          </div>
+        </div>
+
+        <!-- Right: illustration card -->
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__card">
+            <svg class="hero__tree" viewBox="0 0 280 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Ground -->
+              <ellipse cx="140" cy="285" rx="62" ry="10" fill="#5AAF7E" opacity="0.3"/>
+              <!-- Trunk -->
+              <rect x="126" y="225" width="28" height="64" rx="7" fill="#5AAF7E" opacity="0.55"/>
+              <!-- Crown back layers -->
+              <ellipse cx="100" cy="208" rx="52" ry="44" fill="#2A5640" opacity="0.55"/>
+              <ellipse cx="180" cy="208" rx="52" ry="44" fill="#2A5640" opacity="0.55"/>
+              <!-- Crown main -->
+              <ellipse cx="140" cy="175" rx="80" ry="72" fill="#3A7D5A" opacity="0.88"/>
+              <!-- Crown highlight -->
+              <ellipse cx="140" cy="138" rx="58" ry="52" fill="#5AAF7E" opacity="0.7"/>
+              <!-- Fruits -->
+              <circle cx="113" cy="164" r="10" fill="#E85D3A" opacity="0.82"/>
+              <circle cx="161" cy="150" r="8"  fill="#E85D3A" opacity="0.72"/>
+              <circle cx="140" cy="180" r="9"  fill="#F4A261" opacity="0.82"/>
+              <circle cx="118" cy="193" r="7"  fill="#F4A261" opacity="0.65"/>
+              <circle cx="163" cy="185" r="7"  fill="#E85D3A" opacity="0.6"/>
+              <!-- Sparkle dots -->
+              <circle cx="48"  cy="58"  r="5" fill="#F4A261" opacity="0.55"/>
+              <circle cx="232" cy="42"  r="4" fill="#F4A261" opacity="0.45"/>
+              <circle cx="248" cy="105" r="5" fill="#5AAF7E" opacity="0.45"/>
+              <circle cx="28"  cy="145" r="3" fill="#5AAF7E" opacity="0.4"/>
+              <circle cx="255" cy="175" r="4" fill="#F4A261" opacity="0.38"/>
+              <!-- Dashed orbit ring -->
+              <circle cx="140" cy="148" r="128" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" stroke-dasharray="7 5"/>
+            </svg>
+
+            <div class="hero__pill hero__pill--top">
+              <span class="hero__dot"></span>
+              100% DSD Compliant
+            </div>
+            <div class="hero__pill hero__pill--bottom">
+              <span class="hero__dot hero__dot--amber"></span>
+              Established 2014
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats strip -->
+      <div class="hero__strip">
+        <div class="container">
+          <div class="stats-strip">
+            <div class="stats-strip__item">
+              <strong>10+</strong>
+              <span>Years of Excellence</span>
+            </div>
+            <div class="stats-strip__divider" aria-hidden="true"></div>
+            <div class="stats-strip__item">
+              <strong>3 mo – 6 yrs</strong>
+              <span>Ages Accepted</span>
+            </div>
+            <div class="stats-strip__divider" aria-hidden="true"></div>
+            <div class="stats-strip__item">
+              <strong>Gold Star</strong>
+              <span>SA Childcare Award</span>
+            </div>
+            <div class="stats-strip__divider" aria-hidden="true"></div>
+            <div class="stats-strip__item">
+              <strong>100%</strong>
+              <span>DSD Compliant</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVICES
+    ============================================================ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">Our Programmes</span>
+          <h2 class="section__title">A World of Discovery<br>Under One Roof</h2>
+          <p class="section__sub">Every programme is thoughtfully designed to develop the whole child — emotionally, socially, physically, and intellectually.</p>
+        </header>
+
+        <div class="services__grid">
+
+          <!-- Card 1: Early Learning -->
+          <article class="service-card">
+            <div class="service-card__icon service-card__icon--green" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 4L28 10V22L16 28L4 22V10L16 4Z" fill="currentColor" opacity="0.12"/>
+                <path d="M16 4L28 10V22L16 28L4 22V10L16 4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                <circle cx="16" cy="16" r="4" fill="currentColor" opacity="0.5"/>
+                <path d="M16 4V16M4 10L16 16M28 10L16 16" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Early Learning &amp; Care</h3>
+            <p class="service-card__text">A nurturing, structured programme for children aged 3 months to 6 years, blending play-based learning with school-readiness preparation in a safe, stimulating environment.</p>
+            <span class="service-card__tag">Ages 3 months – 6 years</span>
+          </article>
+
+          <!-- Card 2: Extra-Murals -->
+          <article class="service-card">
+            <div class="service-card__icon service-card__icon--amber" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M11 11C11 11 13 9 16 9C19 9 21 11 21 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M9 21L13 17M23 21L19 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="16" cy="16" r="3" fill="currentColor" opacity="0.55"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Extra-Mural Activities</h3>
+            <p class="service-card__text">Included in your monthly programme: Playball, Kumon Maths, English enrichment, Science exploration, and Baking — building confidence, focus, and joy in every child.</p>
+            <span class="service-card__tag">Included in tuition</span>
+          </article>
+
+          <!-- Card 3: Organic Kidz -->
+          <article class="service-card">
+            <div class="service-card__icon service-card__icon--leaf" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 28C16 28 6 21 6 13C6 9 10 6 16 6C22 6 26 9 26 13C26 21 16 28 16 28Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M16 28V16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M16 21C14 20 10 18 10 14" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.55"/>
+                <path d="M16 18C18 17 22 15 22 11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.55"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Organic Kidz Programme</h3>
+            <p class="service-card__text">Teaching children to grow their own food, understand sustainability, and embrace healthy living through hands-on organic gardening and environmental awareness activities.</p>
+            <span class="service-card__tag">Nature &amp; sustainability</span>
+          </article>
+
+          <!-- Card 4: Premium Activities -->
+          <article class="service-card">
+            <div class="service-card__icon service-card__icon--gold" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 4L18.9 10.26L26 11.27L21 16.14L22.18 23L16 19.77L9.82 23L11 16.14L6 11.27L13.09 10.26L16 4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M16 4L18.9 10.26L26 11.27L21 16.14L22.18 23L16 19.77L9.82 23L11 16.14L6 11.27L13.09 10.26L16 4Z" fill="currentColor" opacity="0.12"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Premium Activities</h3>
+            <p class="service-card__text">Optional enrichment add-ons available at an extra cost: Computer Classes, Ballet, Kickboxing, DanceMouse, and Rugby — giving children a truly well-rounded foundation.</p>
+            <span class="service-card__tag">Optional add-ons</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT
+    ============================================================ -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about__grid">
+
+          <!-- Illustration column -->
+          <div class="about__visual">
+            <div class="about__frame">
+              <!-- Gold Star badge -->
+              <div class="about__cert-badge">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="8" r="6"/>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+                </svg>
+                <div>
+                  <strong>Gold Star Award</strong>
+                  <span>SA Childcare Association</span>
+                </div>
+              </div>
+
+              <!-- Years badge -->
+              <div class="about__years-badge" aria-label="10 plus years nurturing young minds">
+                <strong>10+</strong>
+                <span>Years</span>
+              </div>
+
+              <!-- Main SVG illustration -->
+              <svg class="about__illustration" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="150" cy="150" r="138" fill="#3A7D5A" opacity="0.06"/>
+                <circle cx="150" cy="150" r="108" fill="#3A7D5A" opacity="0.05"/>
+                <!-- Teacher (centre, slightly larger) -->
+                <circle cx="150" cy="96" r="28" fill="#2A5640" opacity="0.82"/>
+                <path d="M120 185C120 158 133 143 150 141C167 143 180 158 180 185" fill="#2A5640" opacity="0.82"/>
+                <!-- Child left -->
+                <circle cx="86" cy="116" r="22" fill="#3A7D5A" opacity="0.72"/>
+                <path d="M64 185C64 163 73 152 86 150C99 152 108 163 108 185" fill="#3A7D5A" opacity="0.72"/>
+                <!-- Child right -->
+                <circle cx="214" cy="116" r="22" fill="#3A7D5A" opacity="0.72"/>
+                <path d="M192 185C192 163 201 152 214 150C227 152 236 163 236 185" fill="#3A7D5A" opacity="0.72"/>
+                <!-- Ground line -->
+                <line x1="50" y1="185" x2="250" y2="185" stroke="#3A7D5A" stroke-width="1.5" opacity="0.2"/>
+                <!-- Sparkle dots -->
+                <circle cx="55"  cy="68"  r="5" fill="#F4A261" opacity="0.6"/>
+                <circle cx="245" cy="78"  r="4" fill="#F4A261" opacity="0.5"/>
+                <circle cx="150" cy="232" r="6" fill="#F4A261" opacity="0.4"/>
+                <circle cx="48"  cy="210" r="3" fill="#5AAF7E" opacity="0.5"/>
+                <circle cx="258" cy="200" r="4" fill="#5AAF7E" opacity="0.4"/>
+                <circle cx="260" cy="130" r="3" fill="#F4A261" opacity="0.4"/>
+                <circle cx="40"  cy="150" r="3" fill="#F4A261" opacity="0.35"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Content column -->
+          <div class="about__content">
+            <span class="section__label">Our Story</span>
+            <h2 class="section__title section__title--left">Nurturing Young Minds<br>Since 2014</h2>
+
+            <p class="about__text">Little Nutty Professors was founded with a simple belief: every child deserves a safe, stimulating, and inclusive space to grow, learn, and discover the world around them.</p>
+            <p class="about__text">Since 2014, we have been a trusted home away from home for families across Meyerton and the surrounding areas. Our centre is fully registered with the SA Childcare Association and 100% compliant with all Department of Social Development regulations — earning us the prestigious <strong>Gold Star Award</strong>.</p>
+
+            <ul class="about__features" role="list">
+              <li class="about__feature">
+                <span class="about__feature-check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+                Registered with the SA Childcare Association
+              </li>
+              <li class="about__feature">
+                <span class="about__feature-check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+                100% DSD compliant — fully regulated and inspected
+              </li>
+              <li class="about__feature">
+                <span class="about__feature-check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+                Family-oriented, inclusive environment for all children
+              </li>
+              <li class="about__feature">
+                <span class="about__feature-check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+                Memorable outings: Spur, Milkfarm, Wild Animal Farm, SPCA &amp; more
+              </li>
+            </ul>
+
+            <a href="#contact" class="btn btn--primary">Get in Touch</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         REVIEWS / TESTIMONIALS
+    ============================================================ -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">Parent Testimonials</span>
+          <h2 class="section__title">What Our Families Say</h2>
+          <p class="section__sub">The trust and happiness of our families is our greatest achievement.</p>
+        </header>
+
+        <div class="reviews__grid">
+
+          <!-- Review 1 -->
+          <article class="review-card">
+            <div class="review-card__stars" aria-label="5 out of 5 stars">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <blockquote class="review-card__quote">
+              "Little Nutty Professors has been a wonderful place for my child. The staff are incredibly caring, and my little one has truly blossomed. I highly recommend this centre to every parent in Meyerton."
+            </blockquote>
+            <div class="review-card__author">
+              <div class="review-card__avatar" aria-hidden="true">A</div>
+              <div>
+                <strong>Anonymous Parent</strong>
+                <span>Meyerton, Gauteng</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Review 2 -->
+          <article class="review-card">
+            <div class="review-card__stars" aria-label="5 out of 5 stars">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <blockquote class="review-card__quote">
+              "The extra-mural activities are absolutely fantastic. My daughter loves Kumon Maths and Playball — she has grown so much in confidence and ability. Best decision we ever made for her."
+            </blockquote>
+            <div class="review-card__author">
+              <div class="review-card__avatar" aria-hidden="true">T</div>
+              <div>
+                <strong>Thandeka M.</strong>
+                <span>Meyerton, Gauteng</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Review 3 -->
+          <article class="review-card">
+            <div class="review-card__stars" aria-label="5 out of 5 stars">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <blockquote class="review-card__quote">
+              "We are so grateful for the Organic Kidz programme. Our son now loves gardening and eats his vegetables with pride. The centre is truly a gem — caring staff who go above and beyond."
+            </blockquote>
+            <div class="review-card__author">
+              <div class="review-card__avatar" aria-hidden="true">S</div>
+              <div>
+                <strong>Sarah van den Berg</strong>
+                <span>Meyerton, Gauteng</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="reviews__cta">
+          <a href="https://www.facebook.com/people/Little-Nutty-Proffessors/100075604668540/" target="_blank" rel="noopener noreferrer" class="btn btn--outline-dark">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+            View on Facebook
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT
+    ============================================================ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact__grid">
+
+          <!-- Info column -->
+          <div class="contact__info">
+            <span class="section__label">Get in Touch</span>
+            <h2 class="section__title section__title--left">Ready to Enrol?</h2>
+            <p class="contact__intro">We would love to meet your family. Reach out today to arrange a visit or to find out more about our programmes and availability.</p>
+
+            <div class="contact__details">
+
+              <div class="contact__detail">
+                <div class="contact__detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div>
+                  <span>Phone</span>
+                  <a href="tel:+27823351164">+27 82 335 1164</a>
+                </div>
+              </div>
+
+              <div class="contact__detail">
+                <div class="contact__detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </div>
+                <div>
+                  <span>Email</span>
+                  <a href="mailto:nuttyprofs@gmail.com">nuttyprofs@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact__detail">
+                <div class="contact__detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <span>Address</span>
+                  <address>56 Reitz Street, Meyerton<br>Gauteng, 1960</address>
+                </div>
+              </div>
+
+              <div class="contact__detail">
+                <div class="contact__detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                  </svg>
+                </div>
+                <div>
+                  <span>WhatsApp</span>
+                  <a href="https://wa.me/27823351164" target="_blank" rel="noopener noreferrer">Chat with us on WhatsApp</a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Form column -->
+          <div class="contact__form-wrap">
+            <form class="contact__form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+              <div class="form__row">
+                <div class="form__group">
+                  <label for="name">Full Name</label>
+                  <input type="text" id="name" name="name" placeholder="Your full name" required autocomplete="name">
+                </div>
+                <div class="form__group">
+                  <label for="phone">Phone Number</label>
+                  <input type="tel" id="phone" name="phone" placeholder="+27 XX XXX XXXX" autocomplete="tel">
+                </div>
+              </div>
+              <div class="form__group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email">
+              </div>
+              <div class="form__group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell us about your child and any questions you have..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn--cta btn--full">
+                Send Message
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                </svg>
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+
+        <!-- Brand -->
+        <div class="footer__brand">
+          <a href="#home" class="footer__logo-link" aria-label="Back to top">
+            <img src="assets/logos/logo-white.svg" alt="Little Nutty Professors" width="168" height="48">
+          </a>
+          <p class="footer__tagline">Nurturing curious young minds in Meyerton, Gauteng since 2014. Gold Star Award winner — SA Childcare Association.</p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/people/Little-Nutty-Proffessors/100075604668540/" target="_blank" rel="noopener noreferrer" aria-label="Facebook page">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+            <a href="https://wa.me/27823351164" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+                <path d="M12 0C5.373 0 0 5.373 0 12c0 2.096.546 4.063 1.5 5.771L0 24l6.418-1.467A11.955 11.955 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.85 0-3.587-.5-5.082-1.373l-.364-.216-3.812.871.887-3.727-.236-.384A9.96 9.96 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer__col">
+          <h4 class="footer__col-title">Quick Links</h4>
+          <ul role="list">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Our Programmes</a></li>
+            <li><a href="#reviews">Testimonials</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer__col">
+          <h4 class="footer__col-title">Contact</h4>
+          <address>
+            <p><a href="tel:+27823351164">+27 82 335 1164</a></p>
+            <p><a href="mailto:nuttyprofs@gmail.com">nuttyprofs@gmail.com</a></p>
+            <p>56 Reitz Street<br>Meyerton, Gauteng 1960</p>
+          </address>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="year"></span> Little Nutty Professors. All rights reserved.</p>
+        <p>Designed by <a href="https://www.getreframe.co.za" target="_blank" rel="noopener noreferrer">Reframe</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp floating button -->
+  <a href="https://wa.me/27823351164" class="whatsapp-fab" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.096.546 4.063 1.5 5.771L0 24l6.418-1.467A11.955 11.955 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.85 0-3.587-.5-5.082-1.373l-.364-.216-3.812.871.887-3.727-.236-.384A9.96 9.96 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+    </svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
